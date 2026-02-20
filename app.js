@@ -1,1 +1,1 @@
-"console.log('Hello from master branch');" 
+"console.log('Hello from feature branch');" 
